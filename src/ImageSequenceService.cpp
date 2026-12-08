@@ -146,7 +146,7 @@ SequenceCheckResult ImageSequenceService::checkFolder(const QString& folderPath)
 
     if (indexedFrames.isEmpty()) {
         result.message =
-            QStringLiteral("未识别到可用图片命名，请使用 0deg.png 或 0000.png 这类命名。");
+            QStringLiteral("未识别到可用图片命名，请使用 view001_2deg.png、0deg.png 或 0000.png 这类命名。");
         return result;
     }
 

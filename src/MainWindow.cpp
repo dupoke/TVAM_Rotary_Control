@@ -405,7 +405,7 @@ void MainWindow::setupUi() {
     btnSyncStart_->setMinimumWidth(90);
     btnSyncStop_->setMinimumWidth(90);
     editImageFolder_->setPlaceholderText(
-        QStringLiteral("选择图片文件夹（支持 0deg.png 或 0000.png）"));
+        QStringLiteral("选择图片文件夹（支持 view001_2deg.png、0deg.png 或 0000.png）"));
 
     editCameraSaveDir_->setCursor(Qt::PointingHandCursor);
     editCameraSaveDir_->setToolTip(QStringLiteral("点击选择相机保存目录"));
@@ -3263,7 +3263,7 @@ QWidget* MainWindow::createProjectorSyncPanel() {
     editImageFolder_ = new QLineEdit();
     editImageFolder_->setObjectName(QStringLiteral("editImageFolder"));
     editImageFolder_->setPlaceholderText(
-        QStringLiteral("选择图片文件夹（支持 0deg.png 或 0000.png）"));
+        QStringLiteral("选择图片文件夹（支持 view001_2deg.png、0deg.png 或 0000.png）"));
     btnBrowseImageFolder_ = new QPushButton(QStringLiteral("浏览"));
     btnBrowseImageFolder_->setObjectName(QStringLiteral("btnBrowseImageFolder"));
     btnCheckImageFolder_ = new QPushButton(QStringLiteral("检查序列"));
